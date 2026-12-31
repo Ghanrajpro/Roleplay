@@ -1,4 +1,5 @@
 import discord
+import os
 from discord.ext import commands
 
 intents = discord.Intents.default()
@@ -18,4 +19,4 @@ async def on_message(message):
         await message.reply("Hello there!")
     await bot.process_commands(message)
 
-bot.run('MTU4ODEyNDE0ODgzMDMwNjM1NQ.GG7uxa.Mx9hnzI-ztUo7Kz29WYWJwm6_IbnlC6AyI-3iQ')
+bot.run('os.environment.get(TOKEN)')
